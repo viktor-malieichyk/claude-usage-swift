@@ -1,0 +1,4 @@
+module CCommonCrypto [system] {
+    header "CommonCrypto/CommonCrypto.h"
+    export *
+}
